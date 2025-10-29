@@ -1,1 +1,1 @@
-# starlight-tech-stack
+# nuxt-tech-stack
